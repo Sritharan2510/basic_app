@@ -27,7 +27,7 @@ class _MyAppState extends State<MyApp> {
   void initThemeMode() async{
     final SharedPreferences prefs = await SharedPreferences.getInstance();
    final bool? repeat = prefs.getBool(KConstants.themeModeKey);
-   isDarkModeNotifier.value = repeat ?? false;
+   isDarkModeNotifier.value = repeat ?? true;
   }
   @override
   Widget build(BuildContext context) {
